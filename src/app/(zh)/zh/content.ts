@@ -28,6 +28,7 @@ export const R = {
   about: '/zh/about',
   faq: '/zh/faq',
   urgent: '/zh/urgent',
+  articles: '/zh/articles',
 } as const;
 
 /** 问题解答页路径。 */
@@ -45,10 +46,10 @@ export const BOOKING = {
 
 /** 社交媒体主页（待提供）。填入后图标自动链接，并写入结构化数据。 */
 export const SOCIAL = {
-  youtube: '',
-  linkedin: '',
-  facebook: '',
-  x: '',
+  youtube: 'https://www.youtube.com/@rvlfunding',
+  linkedin: 'https://www.linkedin.com/company/rvl-funding-inc/',
+  facebook: 'https://www.facebook.com/profile.php?id=61555228950967',
+  x: 'https://x.com/InfoRvl88301',
 };
 
 export const IMG = {
@@ -103,7 +104,7 @@ export const NAV = [
   { href: R.planning, label: '跨境资产' },
   { href: `${R.planning}#tax`, label: '税务优化' },
   { href: `${R.home}#pricing`, label: '收费标准' },
-  { href: `${R.home}#insights`, label: '洞察' },
+  { href: R.articles, label: '专业文章' },
   { href: R.about, label: '关于我们' },
 ];
 
@@ -473,7 +474,7 @@ export const FOOTER = {
     {
       title: '资源',
       links: [
-        { href: `${R.home}#insights`, label: '洞察' },
+        { href: R.articles, label: '专业文章' },
         { href: R.faq, label: '常见问题' },
         { href: R.urgent, label: '紧急事项' },
         { href: R.ops, label: '企业顾问' },
