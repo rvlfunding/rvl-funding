@@ -1,3 +1,4 @@
+import { getZhArticles } from '@/lib/zh-articles';
 import { R } from '../content';
 import { QUESTIONS } from './questions';
 import { SERVICES_DATA } from './services';
@@ -10,6 +11,7 @@ const STATIC: Record<string, string> = {
   [R.faq]: '常见问题',
   [R.urgent]: '紧急事项',
   [R.states]: '各州落地指南',
+  [R.articles]: '专业文章',
 };
 
 const NAMES: Record<string, string> = {
@@ -17,6 +19,7 @@ const NAMES: Record<string, string> = {
   ...Object.fromEntries(SERVICES_DATA.map((s) => [`/zh/${s.slug}`, s.name])),
   ...Object.fromEntries(STATES.map((s) => [`/zh/states/${s.slug}`, `${s.name}落地指南`])),
   ...Object.fromEntries(QUESTIONS.map((q) => [`/zh/faq/${q.slug}`, q.q])),
+  ...Object.fromEntries(getZhArticles().map((a) => [`${R.articles}/${a.slug}`, a.title])),
 };
 
 export function pageName(path: string) {
