@@ -19,20 +19,37 @@ const EN_PATHS = [
 ];
 
 /** 中英文互为对应的页面。 */
-const PAIRS: Record<string, string> = { '/': '/zh', '/about': '/zh/about' };
-const ZH_TO_EN = Object.fromEntries(Object.entries(PAIRS).map(([en, zh]) => [zh, en]));
+const PAIRS: Record<string, string> = {
+  "/": "/zh",
+  "/life-insurance": "/zh/life-insurance",
+  "/key-person": "/zh/key-person",
+  "/start": "/zh/start",
+  "/retirement": "/zh/retirement",
+  "/legacy": "/zh/legacy",
+  "/about": "/zh/about",
+  "/transfers": "/zh/transfers",
+  "/guides": "/zh/guides",
+  "/book": "/zh/book",
+  "/tax-coordination": "/zh/tax-coordination",
+  "/business-insurance": "/zh/business-insurance",
+  "/website-privacy": "/zh/website-privacy",
+  "/business-setup": "/zh/business-setup",
+  "/buy-sell": "/zh/buy-sell",
+  "/payroll": "/zh/payroll",
+  "/connect": "/zh/connect",
+  "/services": "/zh/services"
+};
+const counterpart: Record<string,string> = Object.fromEntries(Object.entries(PAIRS).map(([en, zh]) => [zh, en]));
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const en = EN_PATHS.map((p) => ({
-    url: `${SITE}${p}`,
-    lastModified: now,
-    ...(PAIRS[p] ? { alternates: { languages: { en: `${SITE}${p}`, 'zh-Hans': `${SITE}${PAIRS[p]}` } } } : {}),
-  }));
-  const zh = ZH_PATHS.map((p) => ({
-    url: `${SITE}${p}`,
-    lastModified: now,
-    ...(ZH_TO_EN[p] ? { alternates: { languages: { 'zh-Hans': `${SITE}${p}`, en: `${SITE}${ZH_TO_EN[p]}` } } } : {}),
-  }));
-  return [...en, ...zh];
+  const paths = new Set([...EN_PATHS, ...ZH_PATHS, ...Object.keys(PAIRS), ...Object.values(PAIRS)]);
+  return Array.from(paths, (p) => {
+    const en = counterpart[p] || p;
+    const zh = PAIRS[en];
+    return {
+      url: SITE + p, lastModified: now,
+      ...(zh ? { alternates: { languages: { 'en-US': SITE + en, 'zh-Hans': SITE + zh, 'x-default': SITE + en } } } : {}),
+    };
+  });
 }

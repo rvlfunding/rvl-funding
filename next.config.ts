@@ -1,6 +1,10 @@
+import brandPages from './rvl-routes.json';
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return { beforeFiles: brandPages, afterFiles: [], fallback: [] };
+  },
   /**
    * Gated PDFs live in `private/` (outside `public/`) so they are never served
    * directly — they are only reachable through a signed download route. Next's

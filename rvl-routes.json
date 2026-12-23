@@ -1,0 +1,146 @@
+[
+  {
+    "source": "/",
+    "destination": "/rvl-2027/index.html"
+  },
+  {
+    "source": "/life-insurance",
+    "destination": "/rvl-2027/life-insurance/index.html"
+  },
+  {
+    "source": "/key-person",
+    "destination": "/rvl-2027/key-person/index.html"
+  },
+  {
+    "source": "/start",
+    "destination": "/rvl-2027/start/index.html"
+  },
+  {
+    "source": "/retirement",
+    "destination": "/rvl-2027/retirement/index.html"
+  },
+  {
+    "source": "/legacy",
+    "destination": "/rvl-2027/legacy/index.html"
+  },
+  {
+    "source": "/about",
+    "destination": "/rvl-2027/about/index.html"
+  },
+  {
+    "source": "/transfers",
+    "destination": "/rvl-2027/transfers/index.html"
+  },
+  {
+    "source": "/zh",
+    "destination": "/rvl-2027/zh/index.html"
+  },
+  {
+    "source": "/guides",
+    "destination": "/rvl-2027/guides/index.html"
+  },
+  {
+    "source": "/book",
+    "destination": "/rvl-2027/book/index.html"
+  },
+  {
+    "source": "/tax-coordination",
+    "destination": "/rvl-2027/tax-coordination/index.html"
+  },
+  {
+    "source": "/business-insurance",
+    "destination": "/rvl-2027/business-insurance/index.html"
+  },
+  {
+    "source": "/website-privacy",
+    "destination": "/rvl-2027/website-privacy/index.html"
+  },
+  {
+    "source": "/business-setup",
+    "destination": "/rvl-2027/business-setup/index.html"
+  },
+  {
+    "source": "/buy-sell",
+    "destination": "/rvl-2027/buy-sell/index.html"
+  },
+  {
+    "source": "/payroll",
+    "destination": "/rvl-2027/payroll/index.html"
+  },
+  {
+    "source": "/connect",
+    "destination": "/rvl-2027/connect/index.html"
+  },
+  {
+    "source": "/services",
+    "destination": "/rvl-2027/services/index.html"
+  },
+  {
+    "source": "/zh/life-insurance",
+    "destination": "/rvl-2027/zh/life-insurance/index.html"
+  },
+  {
+    "source": "/zh/key-person",
+    "destination": "/rvl-2027/zh/key-person/index.html"
+  },
+  {
+    "source": "/zh/start",
+    "destination": "/rvl-2027/zh/start/index.html"
+  },
+  {
+    "source": "/zh/retirement",
+    "destination": "/rvl-2027/zh/retirement/index.html"
+  },
+  {
+    "source": "/zh/legacy",
+    "destination": "/rvl-2027/zh/legacy/index.html"
+  },
+  {
+    "source": "/zh/about",
+    "destination": "/rvl-2027/zh/about/index.html"
+  },
+  {
+    "source": "/zh/transfers",
+    "destination": "/rvl-2027/zh/transfers/index.html"
+  },
+  {
+    "source": "/zh/guides",
+    "destination": "/rvl-2027/zh/guides/index.html"
+  },
+  {
+    "source": "/zh/book",
+    "destination": "/rvl-2027/zh/book/index.html"
+  },
+  {
+    "source": "/zh/tax-coordination",
+    "destination": "/rvl-2027/zh/tax-coordination/index.html"
+  },
+  {
+    "source": "/zh/business-insurance",
+    "destination": "/rvl-2027/zh/business-insurance/index.html"
+  },
+  {
+    "source": "/zh/website-privacy",
+    "destination": "/rvl-2027/zh/website-privacy/index.html"
+  },
+  {
+    "source": "/zh/business-setup",
+    "destination": "/rvl-2027/zh/business-setup/index.html"
+  },
+  {
+    "source": "/zh/buy-sell",
+    "destination": "/rvl-2027/zh/buy-sell/index.html"
+  },
+  {
+    "source": "/zh/payroll",
+    "destination": "/rvl-2027/zh/payroll/index.html"
+  },
+  {
+    "source": "/zh/connect",
+    "destination": "/rvl-2027/zh/connect/index.html"
+  },
+  {
+    "source": "/zh/services",
+    "destination": "/rvl-2027/zh/services/index.html"
+  }
+]
