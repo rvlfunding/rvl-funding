@@ -11,7 +11,7 @@ const EN_MAP: Record<string, string> = { [R.about]: '/about' };
 export function Header() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname() || R.home;
-  const enHref = EN_MAP[pathname] ?? '/';
+  const enHref = pathname.startsWith('/zh/insights') ? pathname.slice(3) : EN_MAP[pathname] ?? '/';
 
   return (
     <>

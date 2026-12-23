@@ -1,5 +1,6 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { useState, useRef } from 'react';
 
@@ -21,6 +22,7 @@ const nav = [
 ] as const;
 
 export function SiteHeader() {
+  const path = usePathname() || '/';
   const [open, setOpen] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -161,7 +163,7 @@ export function SiteHeader() {
 
               return (
                 <li key={item.href}>
-                  <Link href={item.href}>{item.label}</Link>
+                  <Link href={item.href === '/zh' && path.startsWith('/insights') ? '/zh'+path : item.href}>{item.label}</Link>
                 </li>
               );
             })}

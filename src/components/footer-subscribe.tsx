@@ -32,12 +32,11 @@ export function FooterSubscribe() {
     <div className="footer-subscribe">
       <h5>Briefings</h5>
       <p>
-        USCIS policy shifts, tax reminders, and portfolio governance notes—curated for principals and family
-        offices.
+        Selected articles on family protection, business continuity and U.S. operations.
       </p>
       {status === 'success' ? (
         <p style={{ color: 'rgba(212, 175, 55, 0.95)', fontSize: '0.88rem', fontWeight: 600 }}>
-          ✓ You are on the list. We will be in touch every Monday.
+          ✓ You are on the list. Thank you.
         </p>
       ) : (
         <>

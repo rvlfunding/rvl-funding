@@ -103,7 +103,7 @@ export const NAV = [
   { href: R.planning, label: '跨境资产' },
   { href: `${R.planning}#tax`, label: '税务优化' },
   { href: `${R.home}#pricing`, label: '收费标准' },
-  { href: `${R.home}#insights`, label: '洞察' },
+  { href: '/zh/insights', label: '资讯' },
   { href: R.about, label: '关于我们' },
 ];
 
@@ -473,7 +473,7 @@ export const FOOTER = {
     {
       title: '资源',
       links: [
-        { href: `${R.home}#insights`, label: '洞察' },
+        { href: '/zh/insights', label: '资讯' },
         { href: R.faq, label: '常见问题' },
         { href: R.urgent, label: '紧急事项' },
         { href: R.ops, label: '企业顾问' },

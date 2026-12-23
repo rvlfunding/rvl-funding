@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-export default function SubscribeForm() {
+export default function SubscribeForm({zh = false}: {zh?: boolean}) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
 
@@ -30,8 +30,8 @@ export default function SubscribeForm() {
 
   if (status === 'success') {
     return (
-      <p style={{ color: 'var(--gold)', fontWeight: 600, marginTop: '1.5rem', fontSize: '1rem' }}>
-        ✓ You're subscribed. We'll be in touch every Monday.
+      <p style={{ color: 'inherit', fontWeight: 600, marginTop: '1.5rem', fontSize: '1rem' }}>
+        ✓ {zh ? '订阅成功，感谢您的关注。' : "You're subscribed. Thank you."}
       </p>
     );
   }
@@ -45,7 +45,8 @@ export default function SubscribeForm() {
         type="email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        placeholder="Email address"
+        aria-label={zh ? '电子邮箱' : 'Email address'}
+        placeholder={zh ? '电子邮箱' : 'Email address'}
         required
         disabled={status === 'loading'}
         style={{
@@ -61,11 +62,11 @@ export default function SubscribeForm() {
         disabled={status === 'loading'}
         style={{ whiteSpace: 'nowrap', opacity: status === 'loading' ? 0.6 : 1 }}
       >
-        {status === 'loading' ? 'Subscribing...' : 'Subscribe'}
+        {status === 'loading' ? (zh ? '订阅中…' : 'Subscribing...') : (zh ? '订阅' : 'Subscribe')}
       </button>
       {status === 'error' && (
-        <p style={{ width: '100%', color: 'red', fontSize: '0.85rem', textAlign: 'center' }}>
-          Something went wrong. Please try again.
+        <p style={{ width: '100%', color: 'red', fontSize: '1rem', textAlign: 'center' }}>
+          {zh ? '未能完成订阅，请稍后重试。' : 'Something went wrong. Please try again.'}
         </p>
       )}
     </form>

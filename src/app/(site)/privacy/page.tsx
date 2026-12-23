@@ -50,7 +50,7 @@ export default function PrivacyPage() {
           <h3>Information you give us</h3>
           <ul>
             <li>
-              <strong>Newsletter sign-up.</strong> Your email address, when you subscribe to our weekly updates.
+              <strong>Newsletter sign-up.</strong> Your email address, when you subscribe to our updates.
             </li>
             <li>
               <strong>Resource download requests.</strong> Your name and email address, and if you choose, your company name and phone
@@ -117,7 +117,7 @@ export default function PrivacyPage() {
             <li>Resend: sending sign-up confirmations, download links and the newsletter, and keeping the newsletter list.</li>
             <li>Google provides our contact form and, with your consent, website analytics.</li>
             <li>Cal.com: consultation booking.</li>
-            <li>GitHub: running the weekly newsletter job.</li>
+            <li>GitHub hosts our website code and runs checks on public sources.</li>
           </ul>
           <p>
             We may also disclose information when the law requires it, or to protect our rights.

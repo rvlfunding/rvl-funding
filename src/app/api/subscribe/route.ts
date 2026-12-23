@@ -81,9 +81,7 @@ export async function POST(req: NextRequest) {
               <div style="padding:24px;">
                 <h2 style="color:#0a2540;margin:0 0 12px;">You're subscribed ✓</h2>
                 <p style="color:#5a6b82;line-height:1.7;margin:0 0 16px;">
-                  Thank you for subscribing. Every Monday, you'll receive curated USCIS policy updates
-                  and cross-border financial intelligence relevant to Chinese nationals and
-                  Chinese-American families.
+                  Thank you for subscribing. Look for selected articles on family protection, business continuity and U.S. operations.
                 </p>
                 <a href="https://www.rvlfunding.com/book"
                    style="display:inline-block;background:#d4af37;color:#0a2540;font-weight:700;
@@ -96,7 +94,7 @@ export async function POST(req: NextRequest) {
                   © 2026 RVL Funding · <a href="https://www.rvlfunding.com" style="color:#d4af37;">www.rvlfunding.com</a>
                 </p>
                 <p style="margin:6px 0 0;font-size:10px;color:#5a6b82;">
-                  RVL Funding · 17800 Castleton St, City of Industry, CA 91748, USA. Every weekly email has an unsubscribe link.
+                  RVL Funding · 17800 Castleton St, City of Industry, CA 91748, USA. Every briefing has an unsubscribe link.
                 </p>
               </div>
             </div>

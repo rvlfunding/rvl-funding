@@ -1,3 +1,4 @@
+import { articles } from '@/insights/catalog';
 import type { MetadataRoute } from 'next';
 import { ZH_PATHS } from './(zh)/zh/data/registry';
 
@@ -21,6 +22,8 @@ const EN_PATHS = [
 /** 中英文互为对应的页面。 */
 const PAIRS: Record<string, string> = {
   "/": "/zh",
+  "/insights": "/zh/insights",
+  ...Object.fromEntries(articles.map(a => ["/insights/"+a.slug, "/zh/insights/"+a.slug])),
   "/funding-gap-calculator": "/zh/funding-gap-calculator",
   "/life-insurance": "/zh/life-insurance",
   "/key-person": "/zh/key-person",

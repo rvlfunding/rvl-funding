@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               <h2 id="collect-h">二、我们收集哪些信息</h2>
               <h3>您主动提供的信息</h3>
               <ul>
-                <li>订阅资讯：订阅每周更新时提供的电子邮箱。</li>
+                <li>订阅资讯：订阅简报时提供的电子邮箱。</li>
                 <li>
                   资料下载申请：申请下载加州公司注册指南等资料时提供的姓名、电子邮箱，以及您选择填写的公司名称和电话。我们会通过邮件发送有时效的下载链接。
                 </li>
@@ -95,7 +95,7 @@ export default function PrivacyPage() {
                 <li>Resend：发送订阅确认、下载链接和资讯邮件，并保存资讯订阅名单；</li>
                 <li>Google：提供 Google 表单及经您同意的网站统计服务。</li>
                 <li>Cal.com：咨询预约；</li>
-                <li>GitHub：运行每周资讯邮件任务。</li>
+                <li>GitHub 托管网站代码并检查公开信息源。</li>
               </ul>
               <p>在法律要求或为保护我们的权利时，我们也可能披露信息。</p>
             </section>
