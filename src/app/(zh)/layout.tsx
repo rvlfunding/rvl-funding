@@ -1,3 +1,4 @@
+import ConsultAnalytics from '@/components/consult-analytics';
 import type { Metadata, Viewport } from 'next';
 import { Cormorant_Garamond, Noto_Sans_SC, Noto_Serif_SC } from 'next/font/google';
 import { SITE_URL } from './zh/content';
@@ -44,7 +45,7 @@ export const viewport: Viewport = {
 export default function ZhRootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-Hans" className={`${serif.variable} ${sans.variable} ${latin.variable}`}>
-      <body>{children}</body>
+      <body>{children}<ConsultAnalytics /></body>
     </html>
   );
 }

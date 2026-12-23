@@ -1,0 +1,19 @@
+#rvl-choice,#rvl-calendar,.rvl-settings{font:400 16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC",sans-serif}
+#rvl-choice[hidden],#rvl-calendar:not([open]){display:none}
+#rvl-choice,#rvl-calendar{box-sizing:border-box;background:#fff;color:#0b1f3f;border:1px solid #d9c898;box-shadow:0 9px 35px #07142833}
+#rvl-choice{display:flex;align-items:center;gap:10px;flex-wrap:wrap;position:fixed;z-index:100000;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(900px,94vw);padding:15px 20px;border-radius:12px}
+#rvl-choice p,#rvl-calendar p{font:inherit;color:inherit;margin:0}
+#rvl-choice p{flex:1 1 360px}
+#rvl-choice a,#rvl-calendar a,.rvl-settings{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#rvl-choice button,#rvl-calendar button{font:inherit;color:#0b1f3f;cursor:pointer;background:white;border:1px solid #0b1f3f;padding:9px 19px;min-width:86px;border-radius:25px}
+#rvl-choice button:hover,#rvl-calendar button:hover{background:#0b1f3f;color:#fff}
+.rvl-settings{cursor:pointer;background:none;border:0;margin:0;padding:8px 0}
+body>.rvl-settings,footer>.rvl-settings{display:block;background:#071428;color:#f6f1e6;padding:12px 20px;width:100%}
+#rvl-calendar{position:fixed;inset:0;margin:auto;padding:0;border-radius:16px;overflow:auto;overscroll-behavior:contain;width:min(1140px,96vw);max-width:96vw;max-height:92vh;max-height:92dvh}
+#rvl-calendar::backdrop{background:#05152ac9}
+#rvl-calendar>div:first-child{display:flex;position:sticky;top:0;z-index:2;gap:8px;align-items:center;justify-content:space-between;padding:12px 18px;background:white;border-bottom:1px solid #e6e7e9}
+#rvl-calendar p{padding:10px 18px}
+#rvl-inline{width:100%;min-height:min(480px,55vh)}
+body:has(#rvl-calendar[open]){overflow:hidden}
+@media(max-width:610px){#rvl-choice p{flex-basis:100%}#rvl-choice button{flex:1}}
+@media print{#rvl-choice,#rvl-calendar,.rvl-settings{display:none!important}}

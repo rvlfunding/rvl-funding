@@ -25,7 +25,7 @@ export default function PrivacyPage() {
 
       <section className="section-intro">
         <div className="container en-legal">
-          <p>Last updated: November 4, 2026</p>
+          <p>Last updated: December 22, 2026</p>
           <p>
             中文读者请看<Link href="/zh/privacy" hrefLang="zh-Hans" lang="zh-Hans">隐私政策（中文）</Link>.
           </p>
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
               limit repeated submissions. It is not stored afterwards.
             </li>
             <li>
-              <strong>Cookies and analytics.</strong> The site’s own code does not set advertising or analytics cookies. The embedded Google Forms and Cal.com pages may set their own
+              <strong>Cookies and analytics.</strong> With your permission, Google Analytics 4 uses analytics cookies to measure visits to public pages, referral sources, browser information and booking steps. Our analytics events exclude form contents, calculator amounts, booking IDs and contact details. You can change your choice in Analytics settings at the bottom of the page. You can book without analytics. The embedded Google Forms and Cal.com pages may set their own
               cookies under their own policies.
             </li>
           </ul>
@@ -100,7 +100,7 @@ export default function PrivacyPage() {
             <li>To answer your questions and follow up on consultation requests.</li>
             <li>To send the download links and the newsletter you asked for.</li>
             <li>To schedule and prepare for consultations.</li>
-            <li>To keep the website secure and working.</li>
+            <li>To keep the website running securely and, with consent, understand visits and bookings.</li>
             <li>To meet legal obligations.</li>
           </ul>
           <p>
@@ -115,7 +115,7 @@ export default function PrivacyPage() {
           <ul>
             <li>Vercel: website hosting.</li>
             <li>Resend: sending sign-up confirmations, download links and the newsletter, and keeping the newsletter list.</li>
-            <li>Google: the contact form, through Google Forms.</li>
+            <li>Google provides our contact form and, with your consent, website analytics.</li>
             <li>Cal.com: consultation booking.</li>
             <li>GitHub: running the weekly newsletter job.</li>
           </ul>

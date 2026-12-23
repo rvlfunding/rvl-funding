@@ -1,3 +1,4 @@
+import ConsultAnalytics from '@/components/consult-analytics';
 import './globals.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
@@ -41,6 +42,7 @@ export default function RootLayout({
         <SiteHeader />
         {children}
         <SiteFooter />
+        <ConsultAnalytics />
       </body>
     </html>
   );

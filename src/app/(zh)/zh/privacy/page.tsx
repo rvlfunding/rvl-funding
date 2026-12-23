@@ -34,7 +34,7 @@ export default function PrivacyPage() {
         />
         <div className="wrap article single">
           <div className="article-body">
-            <p>最近更新：2026 年 11 月 4 日</p>
+            <p>最近更新：2026 年 12 月 22 日</p>
             <p>
               English readers: see the <Link href="/privacy" hrefLang="en" lang="en">Privacy Policy</Link>.
             </p>
@@ -68,7 +68,7 @@ export default function PrivacyPage() {
                 </li>
                 <li>防滥用：提交下载表单时，您的 IP 地址会短暂保存在服务器内存中，用于限制重复提交，之后不会保存。</li>
                 <li>
-                  Cookie 与统计：网站本身的代码不设置广告或统计类 Cookie。嵌入的 Google 表单和 Cal.com 页面可能依其各自政策设置 Cookie。
+                  只有在您允许后，Google Analytics 4 才会使用统计 Cookie，记录访问的公开页面、来源网站、浏览器信息及预约步骤。我们不向该服务发送表单内容、计算金额、预约编号或联系方式。您可以在页脚的“统计偏好”随时更改选择。拒绝统计不影响预约。嵌入的 Google 表单和 Cal.com 页面可能依其各自政策设置 Cookie。
                 </li>
               </ul>
               <p>中文站的「自测」在您的浏览器内完成，答案不会发送给我们。</p>
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
                 <li>回复您的咨询，跟进预约请求；</li>
                 <li>发送您申请的下载链接和资讯邮件；</li>
                 <li>安排并准备咨询会议；</li>
-                <li>维护网站安全与正常运行；</li>
+                <li>维护网站安全与正常运行，并在您允许后分析页面使用与预约流程。</li>
                 <li>履行法律义务。</li>
               </ul>
               <p>我们不出售个人信息，也不为跨情境行为广告目的共享个人信息。</p>
@@ -93,7 +93,7 @@ export default function PrivacyPage() {
               <ul>
                 <li>Vercel：网站托管；</li>
                 <li>Resend：发送订阅确认、下载链接和资讯邮件，并保存资讯订阅名单；</li>
-                <li>Google：通过 Google 表单提供联系表单；</li>
+                <li>Google：提供 Google 表单及经您同意的网站统计服务。</li>
                 <li>Cal.com：咨询预约；</li>
                 <li>GitHub：运行每周资讯邮件任务。</li>
               </ul>
