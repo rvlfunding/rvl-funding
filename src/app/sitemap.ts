@@ -21,6 +21,7 @@ const EN_PATHS = [
 /** 中英文互为对应的页面。 */
 const PAIRS: Record<string, string> = {
   "/": "/zh",
+  "/funding-gap-calculator": "/zh/funding-gap-calculator",
   "/life-insurance": "/zh/life-insurance",
   "/key-person": "/zh/key-person",
   "/start": "/zh/start",
@@ -42,13 +43,12 @@ const PAIRS: Record<string, string> = {
 const counterpart: Record<string,string> = Object.fromEntries(Object.entries(PAIRS).map(([en, zh]) => [zh, en]));
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const paths = new Set([...EN_PATHS, ...ZH_PATHS, ...Object.keys(PAIRS), ...Object.values(PAIRS)]);
   return Array.from(paths, (p) => {
     const en = counterpart[p] || p;
     const zh = PAIRS[en];
     return {
-      url: SITE + p, lastModified: now,
+      url: SITE + p,
       ...(zh ? { alternates: { languages: { 'en-US': SITE + en, 'zh-Hans': SITE + zh, 'x-default': SITE + en } } } : {}),
     };
   });

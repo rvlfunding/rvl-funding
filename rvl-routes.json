@@ -142,5 +142,13 @@
   {
     "source": "/zh/services",
     "destination": "/rvl-2027/zh/services/index.html"
+  },
+  {
+    "source": "/funding-gap-calculator",
+    "destination": "/rvl-2027/funding-gap-calculator/index.html"
+  },
+  {
+    "source": "/zh/funding-gap-calculator",
+    "destination": "/rvl-2027/zh/funding-gap-calculator/index.html"
   }
 ]
