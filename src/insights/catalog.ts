@@ -4,7 +4,7 @@ export const origin = 'https://www.rvlfunding.com';
 export type Locale = 'en' | 'zh';
 type Block = {kind:'p'|'q'|'h'|'small'|'cta'; body:string} | {kind:'table'; body:string[][]};
 type Copy = {
-  title:string; summary:string; description?:string; keywords?:string[];
+  title:string; seoTitle?:string; summary:string; description?:string; keywords?:string[];
   sections?: {heading:string; text:string}[];
   blocks?: Block[];
 };

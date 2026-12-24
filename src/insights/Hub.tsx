@@ -12,7 +12,7 @@ export function metadata(lang:Locale, slug=''):Metadata {
   const description=a?.[lang].description||a?.[lang].summary||(zh?'查阅美国公司股东分红与高管奖金、个人现金流、家庭保障、股权交接、退休计划和跨境经营的中英文案例与指南。':'Explore bilingual insights on U.S. C corp dividends, founder compensation, family protection, business succession, retirement and cross-border operations.');
   const url=origin+link(lang,slug);
   const image=origin+'/rvl-2027/assets/1-1920.webp';
-  return {title,description,alternates:{canonical:url,languages:{'en-US':origin+link('en',slug),'zh-Hans':origin+link('zh',slug),'x-default':origin+link('en',slug)}},
+  return {title:a?.[lang].seoTitle || title,description,alternates:{canonical:url,languages:{'en-US':origin+link('en',slug),'zh-Hans':origin+link('zh',slug),'x-default':origin+link('en',slug)}},
     twitter:{card:'summary_large_image',title,description,images:[image]},
     openGraph:{title,description,url,siteName:'RVL Funding',locale:zh?'zh_CN':'en_US',images:[image],
       ...(a?{type:'article' as const,publishedTime:a.published,tags:a[lang].keywords}:{type:'website' as const})}};
