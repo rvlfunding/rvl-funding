@@ -28,5 +28,30 @@
 .read{max-width:720px;padding:40px 0}
 .read h2{margin-top:32px}
 .read a{text-decoration:underline}
+.hub .abstract{display:block;font-weight:400;color:#415766;margin-top:8px;max-width:72ch}
+.read p{line-height:1.88}
+.read .callout{border-left:3px solid #b7965c;padding:6px 0 6px 20px;color:#125657;font-weight:600;margin-block:26px}
+.read .note{color:#485d6b;border-top:1px solid #d5d8d4;padding-top:16px}
+.comparison{margin:24px 0;overflow-x:auto;border-radius:6px}
+.comparison table{width:100%;border-collapse:collapse;background:white;font:inherit;font-variant-numeric:tabular-nums}
+.comparison th,.comparison td{text-align:right;padding:12px 14px;border-bottom:1px solid #d7e1df;line-height:1.4}
+.comparison th:first-child{text-align:left;width:48%}
+.comparison thead{background:var(--ink);color:white}
+.comparison tbody th{font-weight:400}
+.comparison td{white-space:nowrap}
+.comparison tbody tr:nth-child(3),.comparison tbody tr:last-child{background:#e4efec;color:#144b50;font-weight:600}
+.consult{background:#102e45;color:white;padding:clamp(20px,4vw,36px);margin:32px 0}
+.consult a{color:#efd7a2;text-underline-offset:5px}
+.citations{padding:16px 0;margin-bottom:20px;border-block:1px solid #d5d8d4}
+.citations summary{cursor:pointer;font-weight:600}
+.citations ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px 16px;list-style:none;padding:16px 0 0}
+.related{display:grid;gap:10px;border-top:1px solid #d5d8d4;padding-top:24px}
+.read .related a,.citations a{color:#174959;text-underline-offset:4px}
+@media(max-width:560px){
+  .comparison th,.comparison td{padding:10px 5px}
+  .comparison th:first-child{width:39%}
+  .comparison th{overflow-wrap:normal}
+  .lead h1{text-wrap:balance}
+}
 @media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:660px){.grid{grid-template-columns:1fr;gap:16px;margin-top:22px}.topic,.latest{padding:20px}.lead{padding:25px 0 55px}.menu{justify-content:flex-start}.item{flex-wrap:wrap;gap:5px}.item span:first-child{flex:1}.item time{width:100%}.cover{background-position:62% center}.subscribe button{width:100%}}

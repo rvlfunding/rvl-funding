@@ -2,10 +2,15 @@ import records from './published.json';
 
 export const origin = 'https://www.rvlfunding.com';
 export type Locale = 'en' | 'zh';
-type Copy = {title:string; summary:string; sections: {heading:string; text:string}[]};
+type Block = {kind:'p'|'q'|'h'|'small'|'cta'; body:string} | {kind:'table'; body:string[][]};
+type Copy = {
+  title:string; summary:string; description?:string; keywords?:string[];
+  sections?: {heading:string; text:string}[];
+  blocks?: Block[];
+};
 export type Story = {
   slug:string; topic:string; published:string; status:'published';
-  en:Copy; zh:Copy; sources:{title:string; url:string}[];
+  en:Copy; zh:Copy; sources:{title:string; zh?:string; url:string}[];
 };
 export const sections = [
   {id:'life',en:'Life insurance',zh:'美国家庭寿险',guides:['life-insurance']},
@@ -32,7 +37,11 @@ export const articles = (records as Story[]).map(a=>{
   if(a.status!=='published'||!sections.some(s=>s.id===a.topic)||!(/^[a-z0-9]+(-[a-z0-9]+)*$/).test(a.slug)
     ||!/^\d{4}-\d{2}-\d{2}$/.test(a.published)||!a.sources.length
     ||a.sources.some(s=>!s.title||new URL(s.url).protocol!=='https:')
-    ||[a.en,a.zh].some(c=>!c.title||!c.summary||!c.sections.length||c.sections.some(p=>!p.heading||!p.text)))
+    ||[a.en,a.zh].some(c=>!c.title||!c.summary||(!c.sections?.length&&!c.blocks?.length)
+      ||c.sections?.some(p=>!p.heading||!p.text)
+      ||c.blocks?.some(b=>b.kind==='table'
+        ? b.body.length<2 || b.body.some(row=>row.length!==b.body[0].length||!row.length||row.some(v=>!v))
+        : !b.body || !['p','q','h','small','cta'].includes(b.kind))))
     throw Error('Invalid published article');
   return a;
 }).sort((a,b)=>b.published.localeCompare(a.published));

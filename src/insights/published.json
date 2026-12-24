@@ -1,1 +1,359 @@
-[]
+[
+  {
+    "slug": "c-corp-dividends-vs-executive-bonuses",
+    "topic": "tax",
+    "published": "2026-12-23",
+    "status": "published",
+    "zh": {
+      "title": "美国公司股东分红，如何改善个人现金流？",
+      "summary": "两位创始人都不急着用钱。恰恰在这个时候，他们最有余地决定，下一笔利润该留在公司，还是转到自己手里。",
+      "description": "美国 C 型公司股东分红还是发高管奖金？以两位在境外工作的创始人为例，比较美国税后个人现金流与公司留存，了解 Section 162、Double Bonus 和保单贷款的适用边界。",
+      "keywords": [
+        "美国公司股东分红",
+        "美国 C Corp 分红和高管奖金的区别",
+        "非居民股东的美国股息预扣税",
+        "Section 162 合理薪酬",
+        "Double Bonus 与个人现金流"
+      ],
+      "blocks": [
+        {
+          "kind": "p",
+          "body": "以一家加州公司的真实情况为例。假设公司每年拿出 20 万美元给两位创始人，按股分红，或为两人实际承担的管理工作发奖金。两种付法算下来，公司和个人一年的美国所得税合计相差 75,967 美元。"
+        },
+        {
+          "kind": "q",
+          "body": "两人各持一半股份，这笔税差也能一人分一半吗？"
+        },
+        {
+          "kind": "p",
+          "body": "每位股东当年真正多拿到手的是 1 万美元。另外 55,967 美元留在公司，仍要由两位股东一起决定怎么用。"
+        },
+        {
+          "kind": "p",
+          "body": "两位创始人平时都在中国打理业务，此前没有从这家美国公司领过工资。最初，他们只考虑了分红。把两人每天做的工作也算进来，才有了另一种选择。"
+        },
+        {
+          "kind": "h",
+          "body": "同样付出 20 万美元，公司和股东各留多少？"
+        },
+        {
+          "kind": "p",
+          "body": "我们按加州 C 型公司（C Corp）发放前年度应税利润 40 万美元、每人税前 10 万美元测算，假设两人的奖金都有充分依据、符合全额扣除条件。"
+        },
+        {
+          "kind": "table",
+          "body": [
+            [
+              "年度测算 · 美元",
+              "股东分红",
+              "合理现金奖金"
+            ],
+            [
+              "每人税前金额",
+              "$100,000",
+              "$100,000"
+            ],
+            [
+              "每人美国个人税款",
+              "$10,000",
+              "$0"
+            ],
+            [
+              "每人美国税后可用现金",
+              "$90,000",
+              "$100,000"
+            ],
+            [
+              "公司联邦及加州所得税",
+              "$111,934",
+              "$55,967"
+            ],
+            [
+              "公司当年税后留存",
+              "$88,066",
+              "$144,033"
+            ]
+          ]
+        },
+        {
+          "kind": "p",
+          "body": "如果利润和税务条件连续五年不变，选择合理现金奖金，每人累计多留 5 万美元，公司累计多留 279,836 美元。公司留存日后再分给股东，还要另算当时的税。"
+        },
+        {
+          "kind": "h",
+          "body": "分红看持股，奖金看什么？"
+        },
+        {
+          "kind": "p",
+          "body": "假如明天请两位职业经理人接手，公司会开多少薪水？这比股权比例更能说明奖金是否合理。美国 C 型公司通常不能税前扣除股息。Section 162 允许企业在符合条件时扣除为实际工作支付的合理报酬。"
+        },
+        {
+          "kind": "p",
+          "body": "两人在美国境外履职。按本例假设，现金奖金通常属于美国境外来源，股息则适用 10% 的美国协定预扣税率。若其中一人开始定期赴美工作，就得为他另算一笔账。"
+        },
+        {
+          "kind": "small",
+          "body": "匿名案例测算，非实际报税结果。每人 10 万美元为税前金额。仅计美国联邦及加州所得税，未计中国个税。公司留存按利润口径估算，不等于银行存款。金额独立取整。"
+        },
+        {
+          "kind": "h",
+          "body": "不急着用钱，为什么还要谈个人现金流？"
+        },
+        {
+          "kind": "p",
+          "body": "美国联邦储备银行发布的 2026 年报告显示，在回答财务挑战问题的 6,500 家有雇员的小企业中，50% 在过去一年遇到过现金流不均的问题，包括应收账款回收困难。"
+        },
+        {
+          "kind": "p",
+          "body": "设想两位股东明年都想追加一笔个人投资，偏巧公司也要备货。手里已有现金的人，可以自己决定要不要投。把钱全部留在公司的人，还得和合伙人商量这时候能不能再分红。"
+        },
+        {
+          "kind": "h",
+          "body": "什么时候值得考虑 Double Bonus？"
+        },
+        {
+          "kind": "p",
+          "body": "两位创始人还考虑过用高管奖金支付个人寿险保费。上表里的税差，发现金时就已经有了。Double Bonus 通常由公司另付一笔奖金，帮高管承担相关个税。本例假设下没有需要补足的美国个税，这笔额外支出可以省下。"
+        },
+        {
+          "kind": "p",
+          "body": "两位创始人都不急用钱，真正要决定的是，每人每年这 10 万美元里，有多少愿意长期用于家庭保障。若每年全数交保费，五年各投入 50 万美元。每年从这笔奖金里留下的现钱也就成了零。"
+        },
+        {
+          "kind": "p",
+          "body": "日后若想把握一笔临时出现的投资机会，持有人还可能有另一条筹资途径。合同允许且保单已有足够可贷价值时，持有人可以按需申请贷款。能借多少、何时到账，要看当时的保单状况和合同约定。借款会产生利息，未还本息会减少净给付，借款过多还可能导致保单失效。"
+        },
+        {
+          "kind": "p",
+          "body": "不过，机会真来了，手里有现金的人可以直接谈价格，打算借钱的人还得先问利率。即使家里并不缺钱，我们也会先给两位创始人各留一笔不用付利息就能调动的资金。"
+        },
+        {
+          "kind": "q",
+          "body": "合法节税的好处，最终要看股东多了多少选择。公司明年即使不分红，家里也能按计划用钱，个人现金流才算真正改善了。"
+        },
+        {
+          "kind": "cta",
+          "body": "与 RVL 谈谈你的分红计划，看看今年的利润里，有多少适合留给企业，有多少可以交给家庭长期安排。"
+        },
+        {
+          "kind": "small",
+          "body": "测算假设　两人均为美国税务上的非居民外国人、非加州居民，以雇员身份承担的全部相关工作在中国完成。股息符合中美协定 10% 预扣条件且无加州来源例外。现金奖金全额符合合理薪酬扣除条件。普通公司利润全部归属加州，州税 8.84% 当年可扣，联邦税 21%。未计社保、工资附加税、未来分配及其他跨境税费。个人持有保单，公司不享有保单权益。实际安排须经税务顾问及合同复核。"
+        }
+      ]
+    },
+    "en": {
+      "title": "U.S. C Corp Dividends or Bonuses? What Founders Keep After Tax",
+      "summary": "Neither founder needed the money right away. That gave them time to decide how much of the next payout they wanted to keep within easy reach.",
+      "description": "Compare U.S. C corp dividends and executive bonuses for two founders working abroad. See how Section 162, double bonuses and timing affect personal cash flow.",
+      "keywords": [
+        "C corp dividends vs executive bonuses",
+        "Section 162 reasonable compensation",
+        "U.S. dividend withholding for nonresident shareholders",
+        "double bonus plan",
+        "personal cash flow for founders"
+      ],
+      "blocks": [
+        {
+          "kind": "p",
+          "body": "We modeled a $200,000 annual payout for two founders of a California company. Paying a dividend or a cash bonus for their management work produced a $75,967 difference in combined annual U.S. income taxes."
+        },
+        {
+          "kind": "q",
+          "body": "The founders own equal shares. Could each take home half the savings?"
+        },
+        {
+          "kind": "p",
+          "body": "Each could spend an extra $10,000 that year. The other $55,967 would stay in the business, where the two owners would still have to agree on how to use it."
+        },
+        {
+          "kind": "p",
+          "body": "Both founders manage the business from China. Neither had drawn a salary from the U.S. company. They had a dividend in mind until the conversation turned to the work they were doing."
+        },
+        {
+          "kind": "h",
+          "body": "One company, the same $200,000 payout"
+        },
+        {
+          "kind": "p",
+          "body": "We modeled $400,000 of annual taxable profit before bonuses and income taxes. Each founder receives $100,000 before tax, either as a dividend or as a cash bonus for work performed."
+        },
+        {
+          "kind": "table",
+          "body": [
+            [
+              "Annual illustration · USD",
+              "Dividend",
+              "Cash bonus"
+            ],
+            [
+              "Gross payment per founder",
+              "$100,000",
+              "$100,000"
+            ],
+            [
+              "U.S. personal tax per founder",
+              "$10,000",
+              "$0"
+            ],
+            [
+              "Cash per founder after U.S. tax",
+              "$90,000",
+              "$100,000"
+            ],
+            [
+              "Federal and California corporate tax",
+              "$111,934",
+              "$55,967"
+            ],
+            [
+              "Earnings retained by the company",
+              "$88,066",
+              "$144,033"
+            ]
+          ]
+        },
+        {
+          "kind": "p",
+          "body": "Over five years, with profits and tax assumptions unchanged, each founder keeps an extra $50,000. The business retains an additional $279,836. A later dividend from those earnings would have its own tax consequences."
+        },
+        {
+          "kind": "h",
+          "body": "What would it cost to replace the founders?"
+        },
+        {
+          "kind": "p",
+          "body": "What the company would pay two outside managers tells us more about reasonable compensation than the ownership split does. A C corporation generally can’t deduct dividends. Section 162 may allow it to deduct reasonable pay for services actually performed."
+        },
+        {
+          "kind": "p",
+          "body": "Both founders work outside the U.S. Under the assumptions below, the dividends face 10% U.S. treaty withholding, while the bonuses are generally foreign-source income. If one founder starts working regularly in California, we’d revisit that founder’s numbers separately."
+        },
+        {
+          "kind": "small",
+          "body": "Anonymized case illustration, not filed results. Figures cover U.S. federal and California income taxes only. Chinese individual income tax is excluded. Retained earnings may differ from cash on hand. Figures are independently rounded."
+        },
+        {
+          "kind": "h",
+          "body": "Why hold cash you don’t need today?"
+        },
+        {
+          "kind": "p",
+          "body": "In the Federal Reserve Banks’ 2026 report on small employer firms, 50% of the 6,500 firms answering a question about financial challenges reported uneven cash flow over the previous year, including difficulty collecting receivables."
+        },
+        {
+          "kind": "p",
+          "body": "Suppose both owners spot a personal investment opportunity just as the business needs to build inventory. A founder with cash on hand can decide whether to invest. A founder relying on another dividend has to ask a partner if the business can spare the money."
+        },
+        {
+          "kind": "h",
+          "body": "Where does a Double Bonus fit?"
+        },
+        {
+          "kind": "p",
+          "body": "The founders also considered using bonuses to pay personal life insurance premiums. The tax difference in the table already exists with cash compensation. A double bonus can help cover an executive’s tax bill. Under these assumptions, there’s no U.S. income tax on the bonus to cover."
+        },
+        {
+          "kind": "p",
+          "body": "Putting the full $100,000 annual bonus toward premiums would mean $500,000 per founder over five years and no spending cash from that bonus. The decision rests on the coverage each family needs and the financial flexibility it wants to keep."
+        },
+        {
+          "kind": "p",
+          "body": "If an investment opportunity arises, a policy loan may be another source of funds. Owners can apply as needed once the contract permits borrowing and sufficient loan value exists. Timing and limits depend on the contract and current values. Interest accrues. Unpaid balances reduce net benefits, and excessive borrowing can cause a lapse."
+        },
+        {
+          "kind": "p",
+          "body": "The founder with cash can start negotiating the purchase price. The one planning to borrow needs to check the interest rate first. We’d preserve a pool of cash each founder can draw on without paying interest."
+        },
+        {
+          "kind": "q",
+          "body": "A lower tax bill is most useful when it leaves the founders with more choices. The test comes in a year without a dividend. Can each family still go ahead with its plans?"
+        },
+        {
+          "kind": "cta",
+          "body": "Talk with RVL about how much cash to keep in the business and how much to keep within reach at home."
+        },
+        {
+          "kind": "small",
+          "body": "Assumptions    Both are nonresident alien employees and California nonresidents working entirely in China. Dividends qualify for 10% treaty withholding with no California sourcing exception. Bonuses qualify in full. All ordinary corporate profit is taxable in California at 8.84%, deductible in the same year for federal tax at 21%. Excludes payroll taxes, social contributions, future distributions and other cross-border costs. Each founder owns the policy with no employer interest. Review actual facts and policy terms with qualified advisers."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve Banks · p. 9",
+        "zh": "美联储银行调查 · 第 9 页",
+        "url": "https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf#page=9"
+      },
+      {
+        "title": "IRS · Dividends",
+        "zh": "IRS · 股息",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/forming-a-corporation"
+      },
+      {
+        "title": "Tax treaty · Art. 9",
+        "zh": "中美税收协定第九条",
+        "url": "https://www.irs.gov/pub/irs-trty/china.pdf#page=8"
+      },
+      {
+        "title": "IRS · Pay for services",
+        "zh": "IRS · 境外履职",
+        "url": "https://www.irs.gov/publications/p515"
+      },
+      {
+        "title": "Reasonable pay",
+        "zh": "合理薪酬",
+        "url": "https://www.law.cornell.edu/cfr/text/26/1.162-7"
+      },
+      {
+        "title": "Executive bonuses",
+        "zh": "高管奖金",
+        "url": "https://www.law.cornell.edu/cfr/text/26/1.162-9"
+      },
+      {
+        "title": "Federal rate",
+        "zh": "联邦公司税",
+        "url": "https://www.irs.gov/instructions/i1120"
+      },
+      {
+        "title": "California rate",
+        "zh": "加州公司税",
+        "url": "https://www.ftb.ca.gov/file/business/types/corporations/c-corporations.html"
+      },
+      {
+        "title": "State tax deduction",
+        "zh": "州税扣除",
+        "url": "https://www.law.cornell.edu/uscode/text/26/164"
+      },
+      {
+        "title": "CA nonresidents",
+        "zh": "加州非居民",
+        "url": "https://www.ftb.ca.gov/file/personal/residency-status/part-year-and-nonresident.html"
+      },
+      {
+        "title": "CA sourcing",
+        "zh": "加州股息来源",
+        "url": "https://www.ftb.ca.gov/forms/misc/1017.html"
+      },
+      {
+        "title": "Premium limits",
+        "zh": "保费扣除限制",
+        "url": "https://www.law.cornell.edu/cfr/text/26/1.264-1"
+      },
+      {
+        "title": "Premium payments",
+        "zh": "雇主支付保费",
+        "url": "https://www.law.cornell.edu/cfr/text/26/1.61-2"
+      },
+      {
+        "title": "CA insurance guide",
+        "zh": "加州保险局 · 保单贷款",
+        "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/07-life/life-ins-guide.cfm"
+      },
+      {
+        "title": "NAIC · Policy loans",
+        "zh": "NAIC · 贷款与失效",
+        "url": "https://content.naic.org/sites/default/files/inline-files/049_I.pdf"
+      }
+    ]
+  }
+]
