@@ -9,7 +9,7 @@ assert.equal(process.env.VERCEL_GIT_COMMIT_REF,'college-report-399-preview','Use
 assert.ok(!process.env.RVL_COLLEGE_PAYMENTS || process.env.RVL_COLLEGE_PAYMENTS==='test');
 assert.ok(!process.env.STRIPE_SECRET_KEY || process.env.STRIPE_SECRET_KEY.startsWith('rk_test_'));
 const source=fs.readFileSync('college-preview-files.json');
-assert.equal(createHash('sha256').update(source).digest('hex'),'5e6c2e7d1872b881e60f995cdae9cba87fad0b470ebd452c23944afb7c6e9458');
+assert.equal(createHash('sha256').update(source).digest('hex'),'48d08af802d7d92800faec87ec2123a8634bab2ccd58bed8728e480ef23e13c1');
 const files=Object.entries(JSON.parse(source));
 assert.equal(files.length,21);
 for(const [name,original] of files) {
